@@ -1,0 +1,5 @@
+[2026-02-20 15:38:29] [INFO] [main.c:12] - System started successfully.
+[2026-02-20 15:38:29] [NOTICE] [main.c:16] - Server is listening on port 8080
+[2026-02-20 15:38:29] [ERROR] [main.c:20] - Failed to connect to database 'users_db'
+[2026-02-20 15:38:29] [DEBUG] [main.c:31] - This debug message SHOULD be visible now. Value: 3.141500
+[2026-02-20 15:38:29] [EMERGENCY] [main.c:32] - SYSTEM FAILURE! SHUTTING DOWN!
